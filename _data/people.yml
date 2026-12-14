@@ -3,13 +3,8 @@ tbs:
     role: collab
     image: /img/people/tbs.jpeg
     bio: Scheduling and Line Balancing advisor at Airbus
-    
-jdv:
-    display_name: "Jorge Diaz Velilla"
-    role: faculty
-    image: /img/people/jdv.png
-    bio: Professor
-    
+  
+ 
 ags:
     display_name: "Álvaro García Sánchez"
     role: faculty
